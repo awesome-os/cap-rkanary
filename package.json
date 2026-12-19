@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-rkanary",
+  "version": "0.0.0-tde2fd965.8ec1d5f0.5f8bd495.0",
+  "type": "module",
+  "description": "Awesome-OS rkanary Semantic Code Analysis, Taint Tracking & CWE Rule Catalog Capability",
+  "exports": {
+    ".": "./cap/index.mts",
+    "./capability": "./cap/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/rkanary.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "GPL-3.0-or-later"
+}

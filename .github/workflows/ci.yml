@@ -1,0 +1,30 @@
+name: CI — rkanary Semantic Code Analysis & Taint Tracking Capability
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  capability-ci:
+    uses: awesome-os/.github/.github/workflows/capability-ci.yml@main
+
+  native-r-build:
+    name: Native R + Tree-sitter C Package Build Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install R build toolchain
+        run: sudo apt-get update && sudo apt-get install -y r-base-dev
+      - name: Verify R package compilation (rcts.c + vendored tree-sitter grammars)
+        run: R CMD INSTALL --no-multiarch --with-keep.source .
+      - name: Run Capability Tests
+        run: npm test

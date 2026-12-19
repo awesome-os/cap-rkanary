@@ -20,3 +20,14 @@ cobertura.xmlsite/
 dev/HANDOFF.md
 dev/WORK-UNITS.md
 dev/cwe/PROGRESS.md
+
+# Awesome-OS build artifacts
+build/
+dist/
+.awesome-oci/
+.buildchain/
+node_modules/
+*.a
+*.so*
+*.log
+

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-rkanary",
+  "name": "Awesome-OS rkanary Semantic Code Analysis & Taint Tracking Capability",
+  "version": "0.0.0-tde2fd965.8ec1d5f0.5f8bd495.0",
+  "license": "GPL-3.0-or-later",
+  "author": "awesome-os",
+  "description": "Semantic code analysis, taint tracking, CWE-mapped SAST rule catalog (768 rules covering 956 MITRE CWE research view entries), SARIF/GitLab/JSON reporting, and vendored tree-sitter runtime with 14 language grammars (R, Python, C, C++, JS, TS, Java, PHP, Go, Bash, Rust, HTML, Dockerfile, YAML).",
+  "kinds": [
+    "forensics",
+    "security",
+    "sast"
+  ],
+  "isolation": "native-abi",
+  "provides": [
+    "rkanary.rules",
+    "rkanary.cwe",
+    "rkanary.grammars",
+    "rkanary.scanCommand",
+    "rkanary.nativeSources"
+  ],
+  "entryPoints": {
+    "main": "cap/index.mts",
+    "capability": "cap/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "de2fd965",
+    "signature": "8ec1d5f0",
+    "impl": "5f8bd495"
+  }
+}

@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-rkanary (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-tde2fd965.8ec1d5f0.5f8bd495.0
+abi=de2fd965
+signature=8ec1d5f0
+impl=5f8bd495
+version=0.0.0-tde2fd965.8ec1d5f0.5f8bd495.0
+release=https://github.com/awesome-os/cap-rkanary/releases/download/v0.0.0-tde2fd965.8ec1d5f0.5f8bd495.0
+source_commit=092a109ad2d1b92856f52d91f829cda88140a86b
+win32_x86_64=cb897f856deed8170cb043358ece72b6412ddbfc9620eefea0b3704eb24d9d84
+linux_x86_64=cb897f856deed8170cb043358ece72b6412ddbfc9620eefea0b3704eb24d9d84
+linux_aarch64=cb897f856deed8170cb043358ece72b6412ddbfc9620eefea0b3704eb24d9d84
+darwin_arm64=cb897f856deed8170cb043358ece72b6412ddbfc9620eefea0b3704eb24d9d84

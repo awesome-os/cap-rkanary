@@ -1,7 +1,0 @@
-src/ts/*/*.c
-src/ts/*/*.h
-src/ts/*/tree_sitter/*.h
-src/ts/lib/src/*.c
-src/ts/lib/src/*.h
-src/ts/lib/src/*/*.h
-src/ts/lib/include/tree_sitter/*.h

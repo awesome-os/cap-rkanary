@@ -25,6 +25,8 @@ jobs:
       - name: Install R build toolchain
         run: sudo apt-get update && sudo apt-get install -y r-base-dev
       - name: Verify R package compilation (rcts.c + vendored tree-sitter grammars)
-        run: R CMD INSTALL --no-multiarch --with-keep.source .
+        run: |
+          mkdir -p "$HOME/R/library"
+          R_LIBS_USER="$HOME/R/library" R CMD INSTALL --no-multiarch --with-keep.source -l "$HOME/R/library" .
       - name: Run Capability Tests
         run: npm test
